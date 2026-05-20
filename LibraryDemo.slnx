@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="LibraryDemoApp/LibraryDemoApp.csproj" />
+  <Project Path="StringTools.Tests/StringTools.Tests.csproj" />
+  <Project Path="StringTools/StringTools.csproj" />
+</Solution>
